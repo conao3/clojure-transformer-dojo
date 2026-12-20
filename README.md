@@ -1,4 +1,4 @@
-# clojure-transformer-dojo
+# transformer-dojo
 
 「あなたの言語で書く Transformer」(Frog イベント、2026-10-24、登壇: LayerX Ryosuke さん) のハンズオン用リポジトリ。元ネタは YAPC::Tokyo 2026 の「Transformerをあなたの言語で―60分で書くLLM推論、Transformer道場」。
 
